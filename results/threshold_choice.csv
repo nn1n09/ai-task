@@ -1,0 +1,5 @@
+﻿model,split,dis_threshold,dis_recall,dis_precision,missed,false_alarm,review_threshold,coverage,auto_acc,flagged,errors_caught,errors_left,catch_threshold,catch_flagged,catch_coverage,catch_errors_caught,catch_errors_left
+effnet_b0_data_leaf,valid,0.5300,1.0000,1.0000,0,0,0.3700,0.9991,0.9995,6,0.5000,3,0.5100,46,0.9929,0.8333,1
+effnet_b0_data_leaf_bgaug0.5,valid,0.3600,1.0000,0.9996,0,2,0.7400,0.6381,0.9995,2360,0.9000,2,0.6600,2051,0.6855,0.8000,4
+resnet50_data_leaf,valid,0.5100,1.0000,1.0000,0,0,0.7300,0.6599,0.9995,2218,0.9048,2,0.7300,2218,0.6599,0.9048,2
+resnet50_data_leaf_wd0.05,valid,0.5100,1.0000,1.0000,0,0,0.7400,0.6837,0.9996,2063,0.8333,2,0.7400,2063,0.6837,0.8333,2

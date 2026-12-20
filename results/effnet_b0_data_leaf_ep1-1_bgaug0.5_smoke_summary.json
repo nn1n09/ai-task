@@ -1,0 +1,55 @@
+{
+  "args": {
+    "model": "effnet_b0",
+    "epochs_head": 1,
+    "epochs_ft": 1,
+    "patience": 3,
+    "batch_size": 32,
+    "workers": 4,
+    "seed": 42,
+    "data_dir": "data_leaf",
+    "smoke": true,
+    "pretrained": true,
+    "dropout": null,
+    "weight_decay": 0.0001,
+    "train_eval_n": 4000,
+    "skip_test": false,
+    "tag": "bgaug0.5"
+  },
+  "params_M": 4.056226,
+  "best_val_f1": 0.00501253129914403,
+  "best_epoch": 1,
+  "best_stage": "finetune",
+  "test_acc": null,
+  "test_f1": null,
+  "history": [
+    {
+      "stage": "head",
+      "epoch": 1,
+      "train_loss": 4.026513481140137,
+      "train_acc": 0.0875,
+      "train_f1": 0.030973350629210472,
+      "train_eval_acc": 0.1875,
+      "train_eval_f1": 0.04054050147533417,
+      "val_loss": 3.8332292556762697,
+      "val_acc": 0.0,
+      "val_f1": 0.0,
+      "lr": 0.0,
+      "sec": 28.322958946228027
+    },
+    {
+      "stage": "finetune",
+      "epoch": 1,
+      "train_loss": 4.037407159805298,
+      "train_acc": 0.05,
+      "train_f1": 0.02735680341720581,
+      "train_eval_acc": 0.19375,
+      "train_eval_f1": 0.054268863052129745,
+      "val_loss": 3.7781105995178224,
+      "val_acc": 0.0125,
+      "val_f1": 0.00501253129914403,
+      "lr": 0.0,
+      "sec": 8.888942956924438
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+﻿model,split,condition,n,acc,macro_f1,crop_acc,follow_leaf,follow_bg
+effnet_b0_data_leaf,valid,원본,3000,0.9993,0.9995,1.0000,,
+effnet_b0_data_leaf,valid,잎만 남김,3000,0.8890,0.8651,0.9300,,
+effnet_b0_data_leaf,valid,배경만 남김,3000,0.0783,0.0615,0.2237,,
+effnet_b0_data_leaf,valid,배경 바꿔치기,3000,0.9323,0.8969,0.9833,0.9323,0.0097
+effnet_b0_data_leaf_bgaug0.5,valid,원본,3000,0.9963,0.9957,0.9993,,
+effnet_b0_data_leaf_bgaug0.5,valid,잎만 남김,3000,0.9910,0.9886,0.9987,,
+effnet_b0_data_leaf_bgaug0.5,valid,배경만 남김,3000,0.0840,0.0557,0.1490,,
+effnet_b0_data_leaf_bgaug0.5,valid,배경 바꿔치기,3000,0.9900,0.9889,0.9987,0.9900,0.0010

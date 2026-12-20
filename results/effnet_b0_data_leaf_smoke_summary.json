@@ -1,0 +1,42 @@
+{
+  "args": {
+    "model": "effnet_b0",
+    "epochs_head": 1,
+    "epochs_ft": 1,
+    "patience": 3,
+    "batch_size": 32,
+    "workers": 4,
+    "seed": 42,
+    "data_dir": "data_leaf",
+    "smoke": true,
+    "pretrained": true
+  },
+  "params_M": 4.056226,
+  "best_val_f1": 0.003508772002533078,
+  "test_acc": 0.0,
+  "test_f1": 0.0,
+  "history": [
+    {
+      "stage": "head",
+      "epoch": 1,
+      "train_loss": 4.011758804321289,
+      "train_acc": 0.06875,
+      "train_f1": 0.022551000118255615,
+      "val_loss": 3.745402956008911,
+      "val_acc": 0.0,
+      "val_f1": 0.0,
+      "sec": 11.078116655349731
+    },
+    {
+      "stage": "finetune",
+      "epoch": 1,
+      "train_loss": 3.9007256507873533,
+      "train_acc": 0.09375,
+      "train_f1": 0.05058223009109497,
+      "val_loss": 3.745001792907715,
+      "val_acc": 0.00625,
+      "val_f1": 0.003508772002533078,
+      "sec": 5.04404616355896
+    }
+  ]
+}
