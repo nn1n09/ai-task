@@ -1,0 +1,9 @@
+﻿model,split,dis_threshold,dis_recall,dis_precision,missed,false_alarm,review_threshold,coverage,auto_acc,flagged,errors_caught,errors_left,catch_threshold,catch_flagged,catch_coverage,catch_errors_caught,catch_errors_left
+effnet_b0_data_leaf,valid,0.6500,1.0000,1.0000,0,0,0.5100,0.9989,0.9995,7,0.6250,3,0.5800,22,0.9966,0.8750,1
+effnet_b0_data_leaf,test,0.6500,0.9997,0.9999,2,1,0.5100,0.9961,0.9982,42,0.4062,19,0.5800,55,0.9949,0.4375,18
+effnet_b0_data_leaf_bgaug0.5,valid,0.3000,1.0000,0.9992,0,4,0.8100,0.9503,0.9995,324,0.8636,3,0.7200,121,0.9814,0.8182,4
+effnet_b0_data_leaf_bgaug0.5,test,0.3000,0.9999,0.9992,1,6,0.8100,0.9390,0.9992,653,0.8974,8,0.7200,280,0.9739,0.8333,13
+resnet50_data_leaf,valid,0.8100,1.0000,1.0000,0,0,0.8100,0.9779,0.9995,144,0.8636,3,0.7700,103,0.9842,0.8182,4
+resnet50_data_leaf,test,0.8100,0.9986,0.9999,11,1,0.8100,0.9739,0.9984,280,0.7671,17,0.7700,190,0.9823,0.6986,22
+resnet50_data_leaf_wd0.05,valid,0.4700,1.0000,0.9998,0,1,0.6800,0.9957,0.9995,28,0.7500,3,0.8100,56,0.9914,0.8333,2
+resnet50_data_leaf_wd0.05,test,0.4700,0.9991,0.9999,7,1,0.6800,0.9929,0.9973,76,0.4200,29,0.8100,152,0.9858,0.6600,17

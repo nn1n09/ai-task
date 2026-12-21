@@ -1,9 +1,9 @@
-﻿rank,model,type,params,valid_acc,valid_f1,note
-1,effnet_b0_data_leaf,딥러닝,4056226,0.9991,0.9988,best epoch F12
-2,resnet50_data_leaf_wd0.05,딥러닝,23585894,0.9982,0.9974,best epoch F12
-3,effnet_b0_data_leaf_bgaug0.5,딥러닝,4056226,0.9969,0.9961,best epoch F9
-4,resnet50_data_leaf,딥러닝,23585894,0.9968,0.9948,best epoch F8
-5,색 히스토그램 + 랜덤 포레스트,고전 ML,2219472,0.9482,0.9269,"학습 5초, 파라미터=전체 노드 수"
-6,색 히스토그램 + 로지스틱 회귀,고전 ML,19494,0.9034,0.8689,학습 3초
-7,사람 규칙 (색),기준선,0,0.1263,0.0125,human_rule 함수 참고
-8,최다 클래스 찍기,기준선,0,0.1041,0.0050,항상 'Orange___Haunglongbing_(Citrus_greening)'
+﻿rank,model,type,params,valid_acc,valid_f1,test_acc,test_f1,note
+1,effnet_b0_data_leaf,딥러닝,4056226,0.9991,0.9988,0.9974,0.9967,best epoch F12
+2,resnet50_data_leaf_wd0.05,딥러닝,23585894,0.9982,0.9974,0.9954,0.9946,best epoch F12
+3,effnet_b0_data_leaf_bgaug0.5,딥러닝,4056226,0.9969,0.9961,0.9945,0.9929,best epoch F9
+4,resnet50_data_leaf,딥러닝,23585894,0.9968,0.9948,0.9934,0.9912,best epoch F8
+5,색 히스토그램 + 랜덤 포레스트,고전 ML,2219472,0.9482,0.9269,0.9392,0.9073,"학습 4초, 파라미터=전체 노드 수"
+6,색 히스토그램 + 로지스틱 회귀,고전 ML,19494,0.9034,0.8689,0.8878,0.8574,학습 3초
+7,사람 규칙 (색),기준선,0,0.1263,0.0125,0.1215,0.0124,human_rule 함수 참고
+8,최다 클래스 찍기,기준선,0,0.1041,0.0050,0.0915,0.0044,항상 'Orange___Haunglongbing_(Citrus_greening)'
