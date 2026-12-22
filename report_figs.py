@@ -26,7 +26,9 @@ NAMES = {  # 그래프에 보일 이름
 }
 
 # 1) 순위표 막대그래프
-rows = list(csv.DictReader(open(f"{RES}/scoreboard.csv", encoding="utf-8-sig")))
+KEEP = ["최다 클래스 찍기", "사람 규칙 (색)", "색 히스토그램 + 랜덤 포레스트",
+        "effnet_b0_data_leaf", "effnet_b0_data_leaf_bgaug0.5"]   # 보고서에 넣을 5개만
+rows = [r for r in csv.DictReader(open(f"{RES}/scoreboard.csv", encoding="utf-8-sig")) if r["model"] in KEEP]
 rows.sort(key=lambda r: float(r["valid_f1"]))          # 아래에서 위로 높아지게
 names = [NAMES.get(r["model"], r["model"]) for r in rows]
 vals = [float(r["valid_f1"]) for r in rows]
